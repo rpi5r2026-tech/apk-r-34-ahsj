@@ -1,0 +1,9 @@
+{
+  "appId": "com.r34.iptv",
+  "appName": "R-34 IPTV",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}

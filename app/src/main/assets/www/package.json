@@ -1,0 +1,23 @@
+{
+  "name": "r-34-iptv",
+  "version": "1.0.0",
+  "description": "R-34 Smart 4K IPTV Player with Permanent Subscription-Independent Favorites Vault",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron .",
+    "web": "npx serve .",
+    "android:sync": "npx cap sync android"
+  },
+  "keywords": [
+    "iptv",
+    "4k",
+    "hls",
+    "dash",
+    "xtream",
+    "m3u",
+    "r-34"
+  ],
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
